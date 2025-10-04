@@ -1,0 +1,55 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Build output
+/dist/
+**/dist/
+/build/
+**/build/
+/.vite/
+**/.vite/
+
+# Env files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Coverage / reports
+coverage/
+**/coverage/
+*.lcov
+
+# Misc
+*.local
+*.cache
+.parcel-cache
+.eslintcache
+.stylelintcache
+
+# Frontend specific
+frontend/.sass-cache
+frontend/.cache
+
+# Backend specific
+backend/debug.log
+backend/npm-debug.log*
+
+# OneDrive artifacts
+~$*

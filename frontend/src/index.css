@@ -1,0 +1,121 @@
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9f9;
+}
+
+.app-root {
+  height: 100vh;
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+  background-color: #00b300;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+button:hover {
+  background-color: #009900;
+}
+select, input[type="text"] {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.small-btn {
+  padding: 6px 10px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.secondary-btn {
+  background: #f0f0f0;
+  color: #222;
+}
+.secondary-btn:hover {
+  background: #e2e2e2;
+}
+
+.panel {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 360px;
+  max-width: calc(100% - 32px);
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  padding: 14px 14px 12px 14px;
+  z-index: 1000; /* keep panel above map */
+  pointer-events: auto;
+}
+.panel h3 {
+  margin: 0 0 8px 0;
+}
+.row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap; /* prevent overlap on small widths */
+}
+.row input[type="text"] {
+  flex: 1;
+  min-width: 0; /* allow shrinking */
+}
+.row > button {
+  white-space: nowrap;
+}
+.form-group {
+  margin-bottom: 10px;
+}
+.badge {
+  display: inline-block;
+  background: #e6f7e6;
+  color: #0a7a0a;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Mobile adjustments: anchor panel at bottom and full width */
+@media (max-width: 640px) {
+  .panel {
+    top: auto;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 24px);
+    padding: 12px;
+  }
+}
+
+.info {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* CSS-based markers (no image assets needed) */
+.marker {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.2);
+}
+.marker-start {
+  background: #2ecc71;
+}
+.marker-end {
+  background: #e74c3c;
+}
